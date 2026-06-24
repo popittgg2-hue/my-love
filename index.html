@@ -1,0 +1,223 @@
+index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для моей Ясюли ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#fff5f7;
+    color:#333;
+    overflow-x:hidden;
+}
+
+.hero{
+    height:100vh;
+    background:url('photo1.jpg') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-content{
+    position:relative;
+    color:white;
+    z-index:1;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.4rem;
+}
+
+.section{
+    max-width:900px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.section h2{
+    color:#d63384;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.photo{
+    width:100%;
+    border-radius:20px;
+    margin:30px 0;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.text{
+    line-height:1.9;
+    font-size:1.15rem;
+}
+
+.final-photo{
+    width:100%;
+    height:100vh;
+    object-fit:cover;
+}
+
+.btn{
+    display:block;
+    margin:50px auto;
+    padding:18px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d88;
+    color:white;
+    font-size:1.2rem;
+    cursor:pointer;
+}
+
+.secret{
+    display:none;
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    padding:30px;
+    font-size:1.3rem;
+    line-height:2;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#999;
+}
+
+.heart{
+    position:fixed;
+    color:#ff4d88;
+    animation:fall linear infinite;
+    top:-50px;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="hero-content">
+        <h1>Для моей Ясюли ❤️</h1>
+        <p>Полтора года самых счастливых моментов моей жизни</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Наша история 💞</h2>
+
+    <div class="text">
+        Дорогая Ясюля.<br><br>
+
+        Нам уже почти полтора года, и за это время ты стала для меня самым дорогим человеком.
+        Я безумно тебя люблю и очень хочу, чтобы у нас всё получилось.<br><br>
+
+        Я помню абсолютно все наши моменты. Помню наш первый поцелуй — наверное,
+        это был самый смешной и одновременно самый счастливый момент в моей жизни.
+        Помню, как мы стеснялись друг друга в Зинке. Помню, как лежали в коморке
+        и еле умещались там вдвоём.<br><br>
+
+        Помню наши прогулки, парк, качели возле детского сада, где мы могли просто
+        лежать и наслаждаться тем, что мы рядом.<br><br>
+
+        Все эти воспоминания для меня бесценны.
+    </div>
+
+    <img src="photo2.jpg" class="photo">
+
+    <div class="text">
+        Я очень рад, что ты у меня есть. Помню, как всё только начиналось.
+        Как мы стали чаще общаться и гулять вместе.<br><br>
+
+        Мы даже завели Сирийчика и до сих пор его не проспали.
+        Про нас можно рассказывать бесконечно долго, и я готов пересказывать
+        наши истории снова и снова.<br><br>
+
+        Конечно, иногда у нас бывают недопонимания, но я очень хочу,
+        чтобы мы всегда решали их вместе. Если тебя что-то беспокоит,
+        говори мне об этом сразу. Давай будем одной командой.<br><br>
+
+        Просто давай будем вместе. Всегда. ❤️
+    </div>
+</div>
+
+<img src="photo3.jpg" class="final-photo">
+
+<button class="btn" onclick="showLove()">
+❤️ Нажми сюда ❤️
+</button>
+
+<div class="secret" id="love">
+    <h2>Для тебя ❤️</h2>
+
+    Ясюля, спасибо тебе за каждый день рядом со мной.<br><br>
+
+    Спасибо за все наши прогулки, разговоры, смех,
+    воспоминания и моменты, которые стали частью моей жизни.<br><br>
+
+    Я не знаю, что ждёт нас впереди,
+    но я знаю одно — я очень люблю тебя
+    и хочу, чтобы мы всегда были рядом друг с другом.<br><br>
+
+    Ты — мой любимый человек.<br><br>
+
+    Люблю тебя бесконечно ❤️
+</div>
+
+<footer>
+С любовью ❤️
+</footer>
+
+<script>
+function showLove(){
+    document.getElementById('love').style.
+display='block';
+    document.getElementById('love').scrollIntoView({
+        behavior:'smooth'
+    });
+}
+
+for(let i=0;i<20;i++){
+    let heart=document.createElement('div');
+    heart.className='heart';
+    heart.innerHTML='❤️';
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=(15+Math.random()*20)+'px';
+    heart.style.animationDuration=(5+Math.random()*8)+'s';
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
